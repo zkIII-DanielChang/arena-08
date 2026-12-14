@@ -1,0 +1,44 @@
+{
+ "schema": "scipdf-parse/v1",
+ "status": "success",
+ "reasons": [],
+ "source_sha256": "5dff92d4fd89a860461f8aca6a58294097da35773207fb2bee528d398f156579",
+ "page_count": 2,
+ "parsed_pages": 2,
+ "counts": {
+  "blocks": 20,
+  "sections": 5,
+  "tables": 1,
+  "equations": 1,
+  "figures": 1,
+  "references": 2,
+  "lines": 44,
+  "artifacts": {
+   "headers": 2,
+   "footers": 0,
+   "page_numbers": 2,
+   "margin_stamps": 0,
+   "footnotes": 0
+  }
+ },
+ "columns_per_page": {
+  "1": 2,
+  "2": 1
+ },
+ "self_check_pass": true,
+ "uncertainties": 0,
+ "unreadable_pages": [],
+ "timing_seconds": 1.186,
+ "outputs": [
+  "parsed.json",
+  "document.md",
+  "anchors.jsonl",
+  "self_check.json",
+  "summary.json"
+ ],
+ "versions": {
+  "python": "3.12.10",
+  "pymupdf": "2.2",
+  "ocr_engines": []
+ }
+}

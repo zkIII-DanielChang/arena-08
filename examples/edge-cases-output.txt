@@ -1,0 +1,15 @@
+# 异常处置与扫描件实测记录（示例输入，非正式案例结果）
+
+## 1) 扫描版 PDF（无文字层）+ tesseract 5.4.0 OCR 兜底
+status=success, ocr_applied, lines=3, self_check_pass=True, timing=2.743s
+  OCR text: 'Scanned Paper Example' (method=ocr:tesseract)
+  OCR text: 'This page has no text layer, only a raster image. OCR fallback must fl' (method=ocr:tesseract)
+
+## 2) 同一扫描 PDF，无 OCR 引擎时（诚实降级）
+status=failed, reasons=['unreadable pages: [1]', 'no body content extracted']
+uncertainties=[{"page": 1, "issue": "no_text_layer", "detail": "no OCR engine available (install tesseract)", "suggestion": "install tesseract or transcribe manually"}]
+page preview rendered: page-0001.png (人工接管位置=第1页)
+
+## 3) 加密 PDF（AES-256，需口令）
+{"status": "failed", "reasons": ["encrypted PDF; password required; no content extracted"], "source": {"path": "D:\\Documents\\qwen-agent\\9srkj4ah24\\bohrium\\test_case\\input\\encrypted.pdf"}}
+处置：不破解、不猜测内容，诚实报 failed 并说明原因。

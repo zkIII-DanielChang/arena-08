@@ -1,0 +1,17 @@
+PASS status_success
+PASS two_columns_page1
+PASS sections_found
+PASS table_found
+PASS table_shape
+PASS table_cells
+PASS equation_numbered
+PASS captions
+PASS references
+PASS no_header_in_body
+PASS no_pagenum_in_body
+PASS column_order_left_first
+PASS self_check_pass
+PASS figures
+selftest: 14/14 passed
+sample pdf: C:\Users\danie\AppData\Local\Temp\scipdf-selftest-d060a6s2\sample.pdf
+sample out: C:\Users\danie\AppData\Local\Temp\scipdf-selftest-d060a6s2\out
